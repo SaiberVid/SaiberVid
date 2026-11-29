@@ -24,7 +24,7 @@
 
 ### Connect
 
-[LinkedIn](https://www.linkedin.com/in/davidgcc/) · [TryHackMe](https://tryhackme.com/p/DavidPhantom)
+[LinkedIn](https://www.linkedin.com/in/davidgcc/) · [HackTheBox](https://profile.hackthebox.com/profile/019d53a0-1a31-71ec-a387-674454a2543b?utm_medium=copy_url)
 
 ---
 
