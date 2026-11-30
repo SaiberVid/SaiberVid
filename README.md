@@ -33,7 +33,7 @@
 <p align="center"><b>Cyber Defense & SOC</b></p>
 <p align="center">
   <img src="./assets/certifications/sc-200.png" alt="SC-200" title="SC-200" width="92" height="92">
-  <img src="https://images.credly.com/images/fb647b84-b5ee-44fc-979f-24dd67bf6703/image.png" alt="CCST Cybersecurity" title="CCST Cybersecurity" width="92" height="92">
+  <img src="./assets/certifications/ccst-cybersecurity-white.png" alt="CCST Cybersecurity" title="CCST Cybersecurity" width="92" height="92">
   <img src="https://images.credly.com/images/d05c40ff-0e15-4c1d-8c4f-6607e93eda24/ITS-Badges-Cybersecurity.png" alt="IT Specialist Cybersecurity" title="IT Specialist Cybersecurity" width="92" height="92">
 </p>
 
