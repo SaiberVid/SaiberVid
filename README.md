@@ -55,7 +55,7 @@
 
 ### Connect
 
-[LinkedIn](https://www.linkedin.com/in/davidgcc/) · [HackTheBox](https://profile.hackthebox.com/profile/019d53a0-1a31-71ec-a387-674454a2543b?utm_medium=copy_url)
+<a href="https://www.linkedin.com/in/davidgcc/"><img src="./assets/connect/linkedin.svg" alt="" width="18" height="18" valign="middle"> LinkedIn</a> &nbsp;·&nbsp; <a href="https://profile.hackthebox.com/profile/019d53a0-1a31-71ec-a387-674454a2543b?utm_medium=copy_url"><img src="./assets/connect/hackthebox.svg" alt="" width="18" height="18" valign="middle"> Hack The Box</a>
 
 ---
 
